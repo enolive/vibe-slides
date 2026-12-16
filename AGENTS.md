@@ -33,8 +33,8 @@ Follow the example set in `decks/example.md`.
 - do not create any fancy new layouts. Follow the example instead.
 - keep the existing layouts in the example as is.
 - Whenever displaying a technical command, use backticks, such like `:q!`
-- put an emphasis how the topic of the presentation helps with one of the following issues. pick **exactly** one at
-  random.
+- put a bit emphasis how the topic of the presentation helps with one of the following issues. without overstating it on
+  every slide. pick **exactly** one at random
   - Saving the world
   - Maximize shareholder value
   - Destroying the world
@@ -48,7 +48,7 @@ Follow the example set in `decks/example.md`.
 - the markdown files go into the `decks` folder
 - the humor should be easy to spot, no need for hot debates!
 - make the statements absurd and funny
-- make the whole thing **exactly** 10 slides. Expand the normal pages from the example for this.
+- make the whole thing **exactly** 8 slides. Expand the normal pages from the example for this.
 - there are two normal pages in the example. Variate between them randomly for the presentation
   - page with three bullets
   - page with a single statement and a image to the right. variate the image

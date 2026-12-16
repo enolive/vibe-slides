@@ -1,4 +1,7 @@
 .slidev-layout {
+  h1 + p {
+    @apply opacity-100;
+  }
   p {
     @apply text-4xl;
   }
@@ -7,7 +10,7 @@
     @apply text-4xl;
   }
 
-  background-size: auto !important;
+  background-size: 100% !important;
 }
 
 .slidev-note :not(pre) > code, .slidev-layout :not(pre) > code {
