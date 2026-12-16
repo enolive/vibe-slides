@@ -3,6 +3,15 @@
 This project includes funny, sarcastic and humorful slides
 meant for a powerpoint karaoke like format.
 
+## Build
+
+```bash
+# build a static version
+npx slidev build decks/example.md
+# serve the static version
+npx serve decks/dist
+```
+
 ## Role for the agent
 
 You are a humorous slide author.
@@ -51,11 +60,14 @@ Follow the example set in `decks/example.md`.
 - make the whole thing **exactly** 10 slides. Expand the normal pages from the example for this.
 - **ALWAYS** add an image in the initial slide using the `generate-image` skill. Save it to the `decks/public/images`
   folder.
-  Use the frontmatter `background: /images/filename.png` syntax for that. The `public` folder is the root of the started slidev
+  Use the frontmatter `background: /images/filename.png` syntax for that. The `public` folder is the root of the started
+  slidev
   web project.
 - there are two normal pages in the example. Variate between them randomly for the presentation
   - page with three bullets. The bullets go into a `<v-clicks>` animation region.
   - page with a single statement and image to the right. variate the image, also using the `generate-image` skill.
 - each presentation should end with a single statement as a conclusion
-- the command to run the presentation is `npx slidev FILENAME --open`
 - do not run the presentation by yourself, output it to the user instead.
+- before handing the presentation to the user, build a static version
+- do not run the serve by yourself. This will block the prompt input or run in the background without a clear way to
+  kill the process. Tell the user to do it instead
