@@ -6,4 +6,10 @@
     margin-top: 0.5em;
     @apply text-4xl;
   }
+
+  background-size: auto !important;
+}
+
+.slidev-note :not(pre) > code, .slidev-layout :not(pre) > code {
+  @apply color-dark;
 }

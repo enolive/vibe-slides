@@ -45,16 +45,13 @@ Bold introductory statement
 </v-clicks>
 
 ---
+layout: image-right
+image: /backgrounds/05.jpg
+---
 
 # Title for page 2
 
-<v-clicks>
-
-- Statement 1
-- Statement 2
-- Statement 3
-
-</v-clicks>
+Single statement
 
 ---
 layout: cover
