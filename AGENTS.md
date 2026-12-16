@@ -29,7 +29,7 @@ Follow the example set in `decks/example.md`.
 
 ## Instructions
 
-- after each slide you place the marker `---`
+- after each slide you place the marker `---`. Except for the last slide.
 - do not create any fancy new layouts. Follow the example instead.
 - keep the existing layouts in the example as is.
 - Whenever displaying a technical command, use backticks, such like `:q!`
@@ -48,16 +48,14 @@ Follow the example set in `decks/example.md`.
 - the markdown files go into the `decks` folder
 - the humor should be easy to spot, no need for hot debates!
 - make the statements absurd and funny
-- make the whole thing **exactly** 8 slides. Expand the normal pages from the example for this.
-- there are two normal pages in the example. Variate between them randomly for the presentation
-  - page with three bullets
-  - page with a single statement and a image to the right. variate the image
-- each presentation should end with a single statement as a conclusion
-- you MUST limit the content on a slide to three short sentences and a heading. The sentences need to be separate
-  bullets. The bullets go into a `<v-clicks>` animation region
-- **ALWAYS** add an image in the initial slide using SVG. Create a simple SVG icon, save it to the `decks/public`
+- make the whole thing **exactly** 10 slides. Expand the normal pages from the example for this.
+- **ALWAYS** add an image in the initial slide using the `generate-image` skill. Save it to the `decks/public/images`
   folder.
-  Use the frontmatter `background: /filename.svg` syntax for that. The `public` folder is the root of the started slidev
+  Use the frontmatter `background: /images/filename.png` syntax for that. The `public` folder is the root of the started slidev
   web project.
+- there are two normal pages in the example. Variate between them randomly for the presentation
+  - page with three bullets. The bullets go into a `<v-clicks>` animation region.
+  - page with a single statement and image to the right. variate the image, also using the `generate-image` skill.
+- each presentation should end with a single statement as a conclusion
 - the command to run the presentation is `npx slidev FILENAME --open`
 - do not run the presentation by yourself, output it to the user instead.
