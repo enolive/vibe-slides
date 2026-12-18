@@ -52,6 +52,7 @@ Follow the example set in `decks/example.md`.
   - Invent a cure against cancer
   - Send Elon Musk to Mars with a one way ticket
   - Tag the whole town with poop emoji stickers
+  - Help other people by constantly telling them to "git gud"
 - use emojis!
 - every generated example goes into a separate markdown file
 - the markdown files go into the `decks` folder
@@ -63,11 +64,14 @@ Follow the example set in `decks/example.md`.
   Use the frontmatter `background: /images/filename.png` syntax for that. The `public` folder is the root of the started
   slidev
   web project.
-- there are two normal pages in the example. Variate between them randomly for the presentation
+- there are several normal pages in the example. Variate between them randomly for the presentation
   - page with three bullets. The bullets go into a `<v-clicks>` animation region.
   - page with a single statement and image to the right. variate the image, also using the `generate-image` skill.
+  - page without any text, but a background image. variate the image, also using the `generate-image` skill.
 - each presentation should end with a single statement as a conclusion
+- limit all text statements to 8 words at max
 - do not run the presentation by yourself, output it to the user instead.
-- before handing the presentation to the user, build a static version
+- before handing the presentation to the user, build a static version. Do not modify the output path. Everything goes to
+  `decks/dist`.
 - do not run the serve by yourself. This will block the prompt input or run in the background without a clear way to
   kill the process. Tell the user to do it instead

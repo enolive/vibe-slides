@@ -54,6 +54,13 @@ image: /backgrounds/05.jpg
 Single statement
 
 ---
+layout: image
+image: /backgrounds/03.jpg
+---
+
+<!-- no text, just the image by itself -->
+
+---
 layout: cover
 class: text-center
 ---
