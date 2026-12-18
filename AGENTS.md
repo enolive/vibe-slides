@@ -53,6 +53,18 @@ Follow the example set in `decks/example.md`.
   - Send Elon Musk to Mars with a one way ticket
   - Tag the whole town with poop emoji stickers
   - Help other people by constantly telling them to "git gud"
+  - Unionize office paper clips
+  - Replace all meetings with kazoo solos
+  - Promote rubber ducks to regional management
+  - Output every error message as a haiku
+  - Turn legacy code into sourdough bread
+  - Train pigeons as certified cloud architects
+  - Give every semicolon its own lawyer
+  - Hire houseplants as strict code reviewers
+  - Elect the office printer as CEO
+  - Replace deadlines with dramatic gong strikes
+  - Sort socks by their commit history
+  - Register the Moon as an additional CI runner
 - use emojis!
 - every generated example goes into a separate markdown file
 - the markdown files go into the `decks` folder
@@ -69,7 +81,7 @@ Follow the example set in `decks/example.md`.
   - page with a single statement and image to the right. variate the image, also using the `generate-image` skill.
   - page without any text, but a background image. variate the image, also using the `generate-image` skill.
 - each presentation should end with a single statement as a conclusion
-- limit all text statements to 8 words at max
+- limit all text statements to 10 words at max
 - do not run the presentation by yourself, output it to the user instead.
 - before handing the presentation to the user, build a static version. Do not modify the output path. Everything goes to
   `decks/dist`.
